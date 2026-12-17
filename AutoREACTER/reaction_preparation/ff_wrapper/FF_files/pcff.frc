@@ -3349,6 +3349,12 @@
  2.0  1   hc    c2    nn    hn2      0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
  2.0  1   c1    c2    nn    hn2      0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
  2.0  1   hc    c2    nn    hn2      0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
+ 1.0  1   c2    c2    nho   c2       0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
+ 1.0  1   c2    c2    nho   c_1      0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
+ 1.0  1   hc    c2    nho   c2       0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
+ 1.0  1   hc    c2    nho   c_1      0.0001      0.0    0.0000      0.0    0.0000      0.0    # AutoREACTER addition; tiny non-zero for validator
+
+ 
 #end
 
 #wilson_out_of_plane  cff91
